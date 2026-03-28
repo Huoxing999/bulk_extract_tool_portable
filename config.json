@@ -1,0 +1,13 @@
+{
+  "archive_dir": "",
+  "output_dir": "",
+  "seven_zip_path": "7z",
+  "passwords": [],
+  "password_cache": {},
+  "jpg_mode_enabled": true,
+  "disguised_suffixes": [
+    ".jpg",
+    ".jpeg"
+  ],
+  "log_plaintext_passwords": false
+}
